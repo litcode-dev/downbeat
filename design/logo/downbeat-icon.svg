@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title>Downbeat</title>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#181A1D"/>
+  <path transform="translate(204.8 204.8) scale(2.4)" fill="#339CFF" d="M61.96 42.16H194.04A30 30 0 0 1 220.02 87.16L153.98 201.54A30 30 0 0 1 102.02 201.54L35.98 87.16A30 30 0 0 1 61.96 42.16Z"/>
+</svg>

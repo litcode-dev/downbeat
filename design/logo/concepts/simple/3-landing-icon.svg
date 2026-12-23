@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <title>Downbeat</title>
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#181A1D"/>
+  <g transform="translate(204.8 204.8) scale(2.4)">
+    <circle cx="128" cy="98" r="62" fill="#339CFF"/>
+    <rect x="28" y="180" width="200" height="40" rx="20" fill="#F2F5F8"/>
+  </g>
+</svg>
